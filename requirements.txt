@@ -1,0 +1,12 @@
+torch
+torchvision
+torchaudio
+pandas
+numpy
+matplotlib
+scikit-learn
+streamlit
+pillow
+tqdm
+kagglehub
+seaborn
